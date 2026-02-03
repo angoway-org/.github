@@ -1,7 +1,7 @@
 <div align="center">
 <h1>ZFLEET Fleet Management System</h1>
 
-![ZFLEET Logo](https://github.com/angoway-org/.github-private/blob/main/profile/logo-composed.png)
+![ZFLEET Logo](https://github.com/angoway-org/.github/blob/main/logo-composed.png)
 
 **Next-Generation Fleet Management for African Markets**
 
